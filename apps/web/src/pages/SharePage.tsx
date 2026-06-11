@@ -198,7 +198,7 @@ export const SharePage: React.FC<SharePageProps> = ({ shareId }) => {
           <p className="text-xs text-text-muted">
             Made with{" "}
             <a href="#/editor" className="text-primary hover:underline">
-              Open Reel Video
+              아나벨 비디오 편집기
             </a>
           </p>
         </div>

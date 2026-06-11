@@ -2,7 +2,7 @@
   "name": "openreel",
   "version": "0.1.0",
   "private": true,
-  "description": "Professional video, audio, and photo editing in your browser",
+  "description": "Annabelle-branded professional video, audio, and photo editing in your browser",
   "type": "module",
   "main": "electron/main.cjs",
   "scripts": {
@@ -42,12 +42,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Augani/openreel-video.git"
+    "url": "https://github.com/reverencem-star/openreel-video.git"
   },
   "bugs": {
-    "url": "https://github.com/Augani/openreel-video/issues"
+    "url": "https://github.com/reverencem-star/openreel-video/issues"
   },
-  "homepage": "https://openreel.video",
+  "homepage": "https://github.com/reverencem-star/openreel-video",
   "engines": {
     "node": ">=18.0.0",
     "pnpm": ">=8.0.0"
@@ -63,8 +63,8 @@
     "electron-builder": "^26.0.12"
   },
   "build": {
-    "appId": "video.openreel.desktop",
-    "productName": "OpenReel Video",
+    "appId": "com.reverencemstar.annabelle-video-editor",
+    "productName": "아나벨 비디오 편집기",
     "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
     "directories": {
       "output": "release"

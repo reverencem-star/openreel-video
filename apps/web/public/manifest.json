@@ -1,7 +1,7 @@
 {
-  "name": "OpenReel",
-  "short_name": "OpenReel",
-  "description": "Professional browser-based video, audio, and photo editing application",
+  "name": "아나벨 비디오 편집기",
+  "short_name": "아나벨",
+  "description": "아나벨 비디오 편집기 - professional browser-based video, audio, and photo editing application",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f172a",

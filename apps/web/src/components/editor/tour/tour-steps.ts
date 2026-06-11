@@ -11,7 +11,7 @@ export const TOUR_STEPS: TourStep[] = [
   {
     id: "welcome",
     target: null,
-    title: "Welcome to OpenReel",
+    title: "아나벨 비디오 편집기에 오신 것을 환영합니다",
     description: "Let's take a quick tour of the editor",
     position: "center",
   },

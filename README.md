@@ -1,22 +1,23 @@
-# OpenReel Video
+# 아나벨 비디오 편집기
 
-> **The open source CapCut alternative. Professional video editing in your browser. No uploads. No installs. 100% open source.**
+> **OpenReel 기반의 아나벨 브랜딩 비디오 편집기. 브라우저와 로컬 앱에서 빠르게 편집하고, 업로드 없이 내 기기에서 작업하세요.**
 
-OpenReel Video is a fully-featured browser-based video editor that runs entirely client-side. Built with React, TypeScript, WebCodecs, and WebGPU for professional-grade video editing without the need for expensive software or cloud processing.
+아나벨 비디오 편집기는 OpenReel Video를 기반으로 한 오픈소스 비디오 편집기입니다. React, TypeScript, WebCodecs, WebGPU로 만들어졌고, 영상/오디오/이미지 편집을 브라우저 안에서 클라이언트 사이드로 처리합니다.
 
-**[Try it Live](https://openreel.video)** | **[Documentation](CONTRIBUTING.md)** | **[Discussions](https://github.com/Augani/openreel-video/discussions)** | **[Twitter](https://x.com/python_xi)**
+**[Annabelle Fork](https://github.com/reverencem-star/openreel-video)** | **[Original OpenReel](https://github.com/Augani/openreel-video)** | **[Documentation](CONTRIBUTING.md)** | **[Discussions](https://github.com/reverencem-star/openreel-video/discussions)**
 
-![OpenReel Editor](https://img.shields.io/badge/Lines%20of%20Code-130k+-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Status](https://img.shields.io/badge/Status-Beta-orange) ![Open Source](https://img.shields.io/badge/Open%20Source-100%25-brightgreen)
+![Annabelle Video Editor](https://img.shields.io/badge/Lines%20of%20Code-130k+-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Status](https://img.shields.io/badge/Status-Beta-orange) ![Open Source](https://img.shields.io/badge/Open%20Source-100%25-brightgreen)
 
 ---
 
-## Why OpenReel?
+## Why Annabelle Video Editor?
 
 - **100% Client-Side** - Your videos never leave your device. No uploads, no cloud processing, complete privacy.
-- **No Installation** - Works in Chrome/Edge. Just open and start editing.
+- **Browser or Desktop** - Use it in Chrome/Edge, or package it as a local desktop app.
 - **Professional Features** - Multi-track timeline, keyframe animations, color grading, audio effects, and more.
 - **GPU Accelerated** - WebGPU and WebCodecs for smooth 4K editing and fast exports.
 - **Free Forever** - MIT licensed, no subscriptions, no watermarks.
+- **Fork-Friendly** - Built from OpenReel with local-first workflow improvements and Annabelle branding.
 
 ---
 
@@ -93,14 +94,14 @@ OpenReel Video is a fully-featured browser-based video editor that runs entirely
 
 ## Quick Start
 
-### Try Online
-Visit **[openreel.video](https://openreel.video)** to start editing immediately.
+### Try Locally
+Run 아나벨 비디오 편집기 locally from this fork.
 
 ### Run Locally
 
 ```bash
 # Clone the repository
-git clone https://github.com/Augani/openreel-video.git
+git clone https://github.com/reverencem-star/openreel-video.git
 cd openreel-video
 
 # Install dependencies (requires Node.js 18+)
@@ -185,14 +186,14 @@ openreel/
 
 ## AI-Managed Development
 
-OpenReel is an experiment in AI-assisted open source development. Claude AI helps manage:
+This fork is based on OpenReel, an experiment in AI-assisted open source development. The upstream project uses Claude AI to help manage:
 
 - **Issue triage** - Reviews and responds to issues
 - **Code implementation** - Writes features and fixes bugs
 - **Code review** - Maintains quality standards
 - **Documentation** - Keeps docs up to date
 
-Human oversight from Augustus ensures strategic direction and final approval on major changes. All code is public, tested, and follows best practices.
+Human oversight from Augustus ensures strategic direction and final approval on major upstream changes. This Annabelle fork keeps attribution to the original project while adding fork-specific branding and local workflow improvements.
 
 **What this means for contributors:**
 - Issues get reviewed quickly (usually within 24 hours)
@@ -217,7 +218,7 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 **Development workflow:**
 ```bash
 # Fork and clone
-git clone https://github.com/Augani/openreel-video.git
+git clone https://github.com/reverencem-star/openreel-video.git
 
 # Create feature branch
 git checkout -b feat/your-feature

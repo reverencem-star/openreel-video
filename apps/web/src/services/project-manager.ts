@@ -277,7 +277,7 @@ class ProjectManager {
         suggestedName: `${project.name}.oreel`,
         types: [
           {
-            description: "OpenReel Project",
+            description: "아나벨 비디오 프로젝트",
             accept: { "application/json": [".oreel", ".json"] },
           },
         ],
@@ -345,7 +345,7 @@ class ProjectManager {
         const [handle] = await win.showOpenFilePicker!({
           types: [
             {
-              description: "OpenReel Project",
+              description: "아나벨 비디오 프로젝트",
               accept: { "application/json": [".oreel", ".json"] },
             },
           ],
